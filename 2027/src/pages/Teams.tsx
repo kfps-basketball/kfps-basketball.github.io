@@ -47,8 +47,15 @@ function Teams() {
         ))}
       </div>
 
+      {/* Shown until "published" is true in teams.json */}
+      {!teamsData.published && (
+        <div className="text-center py-16 text-2xl font-bold text-gray-500 bg-white rounded-lg shadow-md">
+          隊伍邀請中
+        </div>
+      )}
+
       {/* Grade Images */}
-      {gradeImages[selectedDivision] && gradeImages[selectedDivision].length > 0 && (
+      {teamsData.published && gradeImages[selectedDivision] && gradeImages[selectedDivision].length > 0 && (
         <div className="flex flex-wrap lg:flex-nowrap justify-center gap-6 mb-12">
           {gradeImages[selectedDivision].map((image, index) => (
             <a
@@ -69,7 +76,7 @@ function Teams() {
       )}
 
       {/* Teams Grid */}
-      <div className="grid md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12">
+      {teamsData.published && <div className="grid md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12">
         {filteredTeams.map((team) => (
           <Link
             key={team.id}
@@ -90,7 +97,7 @@ function Teams() {
             </div>
           </Link>
         ))}
-      </div>
+      </div>}
     </div>
   )
 }

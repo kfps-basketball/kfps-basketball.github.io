@@ -1,21 +1,11 @@
 {
-  "rankings": {
-    "五年級": {
-      "champion": "石牌國小",
-      "runnerUp": "士林國小",
-      "third": "麗山國小"
-    },
-    "六年級": {
-      "champion": "石牌國小",
-      "runnerUp": "光復國小",
-      "third": "三玉國小"
-    }
-  },
+  "published": false,
+  "rankings": null,
   "matches": [
     {
       "id": 0,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "11:00-11:30",
       "division": "開幕典禮",
       "isEvent": true
@@ -23,409 +13,409 @@
     {
       "id": 1,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "09:10",
       "division": "四年級",
       "teamA": "光復國小",
       "teamB": "石牌國小",
-      "scoreA": 27,
-      "scoreB": 15
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 2,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "10:00",
       "division": "四年級",
       "teamA": "士林國小",
       "teamB": "麗山國小",
-      "scoreA": 14,
-      "scoreB": 16
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 3,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "11:30",
       "division": "六年級 (A)",
       "teamA": "光復國小",
       "teamB": "三興國小",
-      "scoreA": 32,
-      "scoreB": 14
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 4,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "12:20",
       "division": "五年級 (B)",
       "teamA": "麗山國小",
       "teamB": "士林國小",
-      "scoreA": 18,
-      "scoreB": 21
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 5,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "13:10",
       "division": "五年級 (A)",
       "teamA": "光復國小",
       "teamB": "石牌國小",
-      "scoreA": 13,
-      "scoreB": 31
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 6,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "14:00",
       "division": "六年級 (B)",
       "teamA": "石牌國小",
       "teamB": "敦化國小",
-      "scoreA": 38,
-      "scoreB": 18
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 7,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "14:50",
       "division": "五年級 (B)",
       "teamA": "三玉國小",
       "teamB": "敦化國小",
-      "scoreA": 18,
-      "scoreB": 16
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 8,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "15:40",
       "division": "六年級 (A)",
       "teamA": "麗山國小",
       "teamB": "國語實小",
-      "scoreA": 37,
-      "scoreB": 16
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 9,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "16:30",
       "division": "六年級 (B)",
       "teamA": "石牌國小",
       "teamB": "復興實小",
-      "scoreA": 14,
-      "scoreB": 11
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 10,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "17:20",
       "division": "五年級 (A)",
       "teamA": "石牌國小",
       "teamB": "國語實小",
-      "scoreA": 29,
-      "scoreB": 18
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 11,
       "day": 1,
-      "date": "2026-01-16",
+      "date": "2027-01-15",
       "time": "18:10",
       "division": "四年級",
       "teamA": "石牌國小",
       "teamB": "麗山國小",
-      "scoreA": 8,
-      "scoreB": 28
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 12,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "08:00",
       "division": "六年級 (B)",
       "teamA": "石牌國小",
       "teamB": "三玉國小",
-      "scoreA": 20,
-      "scoreB": 19
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 13,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "08:50",
       "division": "五年級 (B)",
       "teamA": "敦化國小",
       "teamB": "士林國小",
-      "scoreA": 15,
-      "scoreB": 33
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 14,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "09:40",
       "division": "六年級 (A)",
       "teamA": "國語實小",
       "teamB": "三興國小",
-      "scoreA": 28,
-      "scoreB": 24
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 15,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "10:30",
       "division": "六年級 (B)",
       "teamA": "三玉國小",
       "teamB": "敦化國小",
-      "scoreA": 33,
-      "scoreB": 15
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 16,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "11:20",
       "division": "六年級 (A)",
       "teamA": "光復國小",
       "teamB": "國語實小",
-      "scoreA": 32,
-      "scoreB": 9
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 17,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "12:10",
       "division": "五年級 (B)",
       "teamA": "麗山國小",
       "teamB": "三玉國小",
-      "scoreA": 20,
-      "scoreB": 11
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 18,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "13:00",
       "division": "五年級 (A)",
       "teamA": "光復國小",
       "teamB": "國語實小",
-      "scoreA": 18,
-      "scoreB": 32
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 19,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "13:50",
       "division": "六年級 (A)",
       "teamA": "光復國小",
       "teamB": "麗山國小",
-      "scoreA": 31,
-      "scoreB": 14
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 20,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "14:40",
       "division": "六年級 (B)",
       "teamA": "三玉國小",
       "teamB": "復興實小",
-      "scoreA": 27,
-      "scoreB": 18
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 21,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "15:30",
       "division": "四年級",
       "teamA": "光復國小",
       "teamB": "士林國小",
-      "scoreA": 18,
-      "scoreB": 38
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 22,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "16:20",
       "division": "六年級 (A)",
       "teamA": "麗山國小",
       "teamB": "三興國小",
-      "scoreA": 28,
-      "scoreB": 17
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 23,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "17:10",
       "division": "六年級 (B)",
       "teamA": "復興實小",
       "teamB": "敦化國小",
-      "scoreA": 15,
-      "scoreB": 17
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 24,
       "day": 2,
-      "date": "2026-01-17",
+      "date": "2027-01-16",
       "time": "18:00",
       "division": "五年級 (B)",
       "teamA": "麗山國小",
       "teamB": "敦化國小",
-      "scoreA": 15,
-      "scoreB": 17
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 25,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "08:00",
       "division": "五年級 (B)",
       "teamA": "三玉國小",
       "teamB": "士林國小",
-      "scoreA": 15,
-      "scoreB": 41
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 26,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "08:50",
       "division": "六年級四強",
       "teamA": "石牌國小",
       "teamB": "麗山國小",
-      "scoreA": 18,
-      "scoreB": 15
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 27,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "09:40",
       "division": "六年級四強",
       "teamA": "光復國小",
       "teamB": "三玉國小",
-      "scoreA": 31,
-      "scoreB": 29
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 28,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "10:30",
       "division": "五年級四強",
       "teamA": "石牌國小",
       "teamB": "麗山國小",
-      "scoreA": 24,
-      "scoreB": 17
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 29,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "11:20",
       "division": "五年級四強",
       "teamA": "士林國小",
       "teamB": "國語實小",
-      "scoreA": 32,
-      "scoreB": 13
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 30,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "12:10",
       "division": "四年級",
       "teamA": "士林國小",
       "teamB": "石牌國小",
-      "scoreA": 40,
-      "scoreB": 12
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 31,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "13:00",
       "division": "五年級排名賽",
       "teamA": "光復國小",
       "teamB": "敦化國小",
-      "scoreA": 9,
-      "scoreB": 30
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 32,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "13:50",
       "division": "六年級排名賽",
       "teamA": "國語實小",
       "teamB": "敦化國小",
-      "scoreA": 24,
-      "scoreB": 28
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 33,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "14:40",
       "division": "四年級",
       "teamA": "光復國小",
       "teamB": "麗山國小",
-      "scoreA": 13,
-      "scoreB": 28
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 34,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "15:30",
       "division": "五年級季軍戰",
       "teamA": "麗山國小",
       "teamB": "國語實小",
-      "scoreA": 17,
-      "scoreB": 12
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 35,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "16:20",
       "division": "六年級季軍戰",
       "teamA": "麗山國小",
       "teamB": "三玉國小",
-      "scoreA": 26,
-      "scoreB": 30
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 36,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "17:10",
       "division": "五年級冠軍戰",
       "teamA": "石牌國小",
       "teamB": "士林國小",
-      "scoreA": 20,
-      "scoreB": 15
+      "scoreA": null,
+      "scoreB": null
     },
     {
       "id": 37,
       "day": 3,
-      "date": "2026-01-18",
+      "date": "2027-01-17",
       "time": "18:00",
       "division": "六年級冠軍戰",
       "teamA": "石牌國小",
       "teamB": "光復國小",
-      "scoreA": 22,
-      "scoreB": 20
+      "scoreA": null,
+      "scoreB": null
     }
   ]
 }

@@ -6,11 +6,6 @@ function Home() {
   // Using images from the reference site
   const teamPhotos = [
     {
-      id: 1,
-      url: `${import.meta.env.BASE_URL}1.jpg`,
-      caption: '球員照片 1 吳劉品希',
-    },
-    {
       id: 2,
       url: `${import.meta.env.BASE_URL}2.jpg`,
       caption: '球員照片 2 莊元赫',
@@ -26,59 +21,9 @@ function Home() {
       caption: '球員照片 5 李亞宸',
     },
     {
-      id: 5,
-      url: `${import.meta.env.BASE_URL}9.jpg`,
-      caption: '球員照片 9 陳承瑀',
-    },
-    {
-      id: 6,
-      url: `${import.meta.env.BASE_URL}10.jpg`,
-      caption: '球員照片 10 王承翰',
-    },
-    {
-      id: 7,
-      url: `${import.meta.env.BASE_URL}12.jpg`,
-      caption: '球員照片 12 陳冠衡',
-    },
-    {
-      id: 8,
-      url: `${import.meta.env.BASE_URL}13.jpg`,
-      caption: '球員照片 13 張宸誌',
-    },
-    {
       id: 9,
       url: `${import.meta.env.BASE_URL}14.jpg`,
       caption: '球員照片 14 黃于廷',
-    },
-    {
-      id: 10,
-      url: `${import.meta.env.BASE_URL}15.jpg`,
-      caption: '球員照片 15 宋奕龍',
-    }, 
-    {
-      id: 11,
-      url: `${import.meta.env.BASE_URL}17.jpg`,
-      caption: '球員照片 17 黃冠睿',
-    },
-    {
-      id: 12,
-      url: `${import.meta.env.BASE_URL}18.jpg`,
-      caption: '球員照片 18 鄭仲甫',
-    }, 
-    {
-      id: 13,
-      url: `${import.meta.env.BASE_URL}21.jpg`,
-      caption: '球員照片 21 簡邵謙',
-    },
-    {
-      id: 14,
-      url: `${import.meta.env.BASE_URL}27.jpg`,
-      caption: '球員照片 27 張順翔',
-    },
-    {
-      id: 15,
-      url: `${import.meta.env.BASE_URL}31.jpg`,
-      caption: '球員照片 31 陳方鍇',
     },
     {
       id: 16,
@@ -94,11 +39,6 @@ function Home() {
       id: 18,
       url: `${import.meta.env.BASE_URL}55.jpg`,
       caption: '球員照片 55 梁晨睿',
-    },
-    {
-      id: 19,
-      url: `${import.meta.env.BASE_URL}77.jpg`,
-      caption: '球員照片 77 鐘季鋼',
     },
   ]
 
@@ -151,7 +91,7 @@ function Home() {
                   <svg className="w-5 h-5 mr-2" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
                     <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                   </svg>
-                  <span>2027年（日期籌備中）</span>
+                  <span>2027年1月15日-17日</span>
                 </div>
                 <div className="flex items-center justify-center">
                   <svg className="w-5 h-5 mr-2" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
@@ -247,26 +187,12 @@ function Home() {
       {/* Latest News */}
       <section className="container mx-auto px-4 py-12">
         <h2 className="text-3xl font-bold mb-8 text-center">最新消息</h2>
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid gap-6 max-w-xl mx-auto">
           <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
-            <div className="text-sm text-gray-500 mb-2">2026-01-01</div>
-            <h3 className="text-xl font-semibold mb-3 text-primary">賽事準備開始</h3>
-            <p className="text-gray-700">
-              新年快樂! 2026年度第十屆光復盃籃球邀請賽即將開打! 新的一年一起燃燒光復魂~
-            </p>
-          </div>
-          <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
-            <div className="text-sm text-gray-500 mb-2">2025-12-29</div>
+            <div className="text-sm text-gray-500 mb-2">2026-12-29</div>
             <h3 className="text-xl font-semibold mb-3 text-primary">賽事日期公告</h3>
             <p className="text-gray-700">
-              本屆賽事日期為 1/16 - 1/18。
-            </p>
-          </div>
-          <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
-            <div className="text-sm text-gray-500 mb-2">2025-12-20</div>
-            <h3 className="text-xl font-semibold mb-3 text-primary">場地確認完成</h3>
-            <p className="text-gray-700">
-              比賽場地已確認為光復國小活動中心，歡迎各位蒞臨觀賽。
+              本屆賽事日期為 1/15 - 1/17。
             </p>
           </div>
         </div>
@@ -321,29 +247,6 @@ function Home() {
         <h2 className="text-3xl font-bold mb-8 text-center">特別感謝</h2>
         <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
           <a
-            href="#"
-            onClick={(e) => e.preventDefault()}
-            className="w-64 h-48 flex items-center justify-center bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow cursor-default"
-          >
-            <img
-              src={`${import.meta.env.BASE_URL}sponsor-logo-annray-capital.png`}
-              alt="贊助廠商 安睿資本"
-              className="max-w-full max-h-full object-contain"
-            />
-          </a>
-          <a
-            href="https://www.hsuslegend.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-64 h-48 flex items-center justify-center bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow cursor-pointer"
-          >
-            <img
-              src={`${import.meta.env.BASE_URL}sponsor-logo-hsus-legend.png`}
-              alt="贊助廠商 潭酵天地"
-              className="max-w-full max-h-full object-contain"
-            />
-          </a>          
-          <a
             href="https://www.dlivetw.com/"
             target="_blank"
             rel="noopener noreferrer"
@@ -354,19 +257,14 @@ function Home() {
               alt="贊助廠商 DLIVE"
               className="max-w-full max-h-full object-contain"
             />
-          </a>          
-          <a
-            href="https://www.facebook.com/tec999/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-64 h-48 flex items-center justify-center bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow cursor-pointer"
-          >
+          </a>
+          <div className="w-64 h-48 flex items-center justify-center bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow">
             <img
-              src={`${import.meta.env.BASE_URL}sponsor-logo-tec.png`}
-              alt="贊助廠商 TEC-Technical Equipment Center"
+              src={`${import.meta.env.BASE_URL}sponsor-logo-shun-kuang.png`}
+              alt="贊助廠商 順光天下"
               className="max-w-full max-h-full object-contain"
             />
-          </a>
+          </div>
         </div>
       </section>
     </div>

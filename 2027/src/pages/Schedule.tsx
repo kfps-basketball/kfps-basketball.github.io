@@ -4,6 +4,7 @@ import scheduleDataRaw from '../data/schedule.json'
 import type { ScheduleData } from '../types/schedule'
 
 const scheduleData = scheduleDataRaw as ScheduleData
+const rankings = scheduleData.rankings
 
 function Schedule() {
   const [searchParams, setSearchParams] = useSearchParams()
@@ -19,10 +20,22 @@ function Schedule() {
   }, [selectedDay, setSearchParams])
 
   const days = [
-    { day: 1, date: '1月16日（五）' },
-    { day: 2, date: '1月17日（六）' },
-    { day: 3, date: '1月18日（日）' },
+    { day: 1, date: '1月15日（五）' },
+    { day: 2, date: '1月16日（六）' },
+    { day: 3, date: '1月17日（日）' },
   ]
+
+  if (!scheduleData.published) {
+    return (
+      <div className="container mx-auto px-4 py-12">
+        <h1 className="text-4xl font-bold mb-8 text-center text-primary">賽程表</h1>
+        <p className="text-center text-gray-600 mb-8">比賽地點：光復國小活動中心</p>
+        <div className="text-center py-16 text-2xl font-bold text-gray-500 bg-white rounded-lg shadow-md">
+          賽程安排中
+        </div>
+      </div>
+    )
+  }
 
   const dayMatches = scheduleData.matches.filter((match) => match.day === selectedDay)
 
@@ -133,8 +146,8 @@ function Schedule() {
         </div>
       )}
 
-      {/* Rankings Section - Only show on Day 3 */}
-      {selectedDay === 3 && (
+      {/* Rankings Section - Only show on Day 3, once there are results */}
+      {selectedDay === 3 && rankings && (
         <div className="mt-12">
           <h2 className="text-3xl font-bold mb-6 text-center text-primary">最終排名</h2>
           <div className="grid md:grid-cols-2 gap-6">
@@ -148,7 +161,7 @@ function Schedule() {
                     <span className="font-bold text-white text-lg">冠軍</span>
                   </div>
                   <span className="font-bold text-white text-lg">
-                    {scheduleData.rankings['五年級'].champion}
+                    {rankings['五年級'].champion}
                   </span>
                 </div>
                 <div className="flex items-center justify-between p-4 bg-gradient-to-r from-gray-300 to-gray-400 rounded-lg shadow-md">
@@ -157,7 +170,7 @@ function Schedule() {
                     <span className="font-bold text-white text-lg">亞軍</span>
                   </div>
                   <span className="font-bold text-white text-lg">
-                    {scheduleData.rankings['五年級'].runnerUp}
+                    {rankings['五年級'].runnerUp}
                   </span>
                 </div>
                 <div className="flex items-center justify-between p-4 bg-gradient-to-r from-orange-400 to-orange-500 rounded-lg shadow-md">
@@ -166,7 +179,7 @@ function Schedule() {
                     <span className="font-bold text-white text-lg">季軍</span>
                   </div>
                   <span className="font-bold text-white text-lg">
-                    {scheduleData.rankings['五年級'].third}
+                    {rankings['五年級'].third}
                   </span>
                 </div>
               </div>
@@ -182,7 +195,7 @@ function Schedule() {
                     <span className="font-bold text-white text-lg">冠軍</span>
                   </div>
                   <span className="font-bold text-white text-lg">
-                    {scheduleData.rankings['六年級'].champion}
+                    {rankings['六年級'].champion}
                   </span>
                 </div>
                 <div className="flex items-center justify-between p-4 bg-gradient-to-r from-gray-300 to-gray-400 rounded-lg shadow-md">
@@ -191,7 +204,7 @@ function Schedule() {
                     <span className="font-bold text-white text-lg">亞軍</span>
                   </div>
                   <span className="font-bold text-white text-lg">
-                    {scheduleData.rankings['六年級'].runnerUp}
+                    {rankings['六年級'].runnerUp}
                   </span>
                 </div>
                 <div className="flex items-center justify-between p-4 bg-gradient-to-r from-orange-400 to-orange-500 rounded-lg shadow-md">
@@ -200,7 +213,7 @@ function Schedule() {
                     <span className="font-bold text-white text-lg">季軍</span>
                   </div>
                   <span className="font-bold text-white text-lg">
-                    {scheduleData.rankings['六年級'].third}
+                    {rankings['六年級'].third}
                   </span>
                 </div>
               </div>

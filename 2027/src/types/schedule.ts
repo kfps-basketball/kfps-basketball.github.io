@@ -25,6 +25,9 @@ export interface Match {
 }
 
 export interface ScheduleData {
-  rankings: Rankings
+  // false shows 賽程安排中 instead of the schedule
+  published: boolean
+  // null until the final results are in
+  rankings: Rankings | null
   matches: Match[]
 }

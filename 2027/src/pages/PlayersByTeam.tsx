@@ -1,4 +1,4 @@
-import { useParams, Link, useSearchParams } from 'react-router-dom'
+import { useParams, Link, Navigate, useSearchParams } from 'react-router-dom'
 import playersData from '../data/players.json'
 import teamsData from '../data/teams.json'
 
@@ -18,6 +18,11 @@ function PlayersByTeam() {
 
   const team = teamsData.teams.find((t) => t.id === Number(teamId))
   const teamPlayers = (playersData.players as Player[]).filter((p) => p.teamId === Number(teamId))
+
+  // Team pages stay hidden until the team list is published
+  if (!teamsData.published) {
+    return <Navigate to={`/teams?division=${fromDivision}`} replace />
+  }
 
   if (!team) {
     return (
