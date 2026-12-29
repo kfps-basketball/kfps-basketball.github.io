@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <title>光復盃籃球邀請賽</title>
+  <script>
+    // GitHub Pages only serves this top-level 404.html, for every year.
+    // /2026/schedule?day=2 -> /2026/?/schedule&day=2, which that year's
+    // index.html turns back into the original URL.
+    var l = window.location;
+    var match = l.pathname.match(/^\/(20\d\d)\/(.+)$/);
+    if (match) {
+      l.replace(
+        '/' + match[1] + '/?/' + match[2].replace(/&/g, '~and~') +
+        (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+        l.hash
+      );
+    }
+  </script>
+</head>
+<body>
+  <p>找不到此頁面。<a href="/">回到光復盃籃球邀請賽</a></p>
+</body>
+</html>
