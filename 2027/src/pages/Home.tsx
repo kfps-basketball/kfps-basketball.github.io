@@ -258,13 +258,18 @@ function Home() {
               className="max-w-full max-h-full object-contain"
             />
           </a>
-          <div className="w-64 h-48 flex items-center justify-center bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow">
+          <a
+            href="https://www.shun-kuang.com.tw/about/about-shunkuang"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-64 h-48 flex items-center justify-center bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow cursor-pointer"
+          >
             <img
               src={`${import.meta.env.BASE_URL}sponsor-logo-shun-kuang.png`}
               alt="贊助廠商 順光天下"
               className="max-w-full max-h-full object-contain"
             />
-          </div>
+          </a>
         </div>
       </section>
     </div>
