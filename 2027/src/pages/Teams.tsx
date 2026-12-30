@@ -47,15 +47,8 @@ function Teams() {
         ))}
       </div>
 
-      {/* Shown until "published" is true in teams.json */}
-      {!teamsData.published && (
-        <div className="text-center py-16 text-2xl font-bold text-gray-500 bg-white rounded-lg shadow-md">
-          隊伍邀請中
-        </div>
-      )}
-
       {/* Grade Images */}
-      {teamsData.published && gradeImages[selectedDivision] && gradeImages[selectedDivision].length > 0 && (
+      {gradeImages[selectedDivision] && gradeImages[selectedDivision].length > 0 && (
         <div className="flex flex-wrap lg:flex-nowrap justify-center gap-6 mb-12">
           {gradeImages[selectedDivision].map((image, index) => (
             <a
@@ -72,6 +65,13 @@ function Teams() {
               />
             </a>
           ))}
+        </div>
+      )}
+
+      {/* Shown until "published" is true in teams.json */}
+      {!teamsData.published && (
+        <div className="text-center py-16 text-2xl font-bold text-gray-500 bg-white rounded-lg shadow-md">
+          隊伍邀請中
         </div>
       )}
 
