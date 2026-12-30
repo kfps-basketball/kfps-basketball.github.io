@@ -72,7 +72,7 @@ function Home() {
   return (
     <div>
       {/* Hero Section with Carousel */}
-      <section className="bg-gradient-to-br from-[#802135] via-[#802135] to-[#ffb81c] text-white lg:min-h-screen flex items-center overflow-hidden py-12 lg:py-0">
+      <section className="bg-gradient-to-br from-primary via-primary to-[#2f6db5] text-white lg:min-h-screen flex items-center overflow-hidden py-12 lg:py-0">
         <div className="container mx-auto px-4 lg:-mt-16">
           <div className="flex flex-col lg:flex-row gap-8 lg:gap-48 items-center">
             {/* Hero Content - Top on mobile/tablet, Left on desktop */}
@@ -148,7 +148,7 @@ function Home() {
                 {/* Previous Button */}
                 <button
                   onClick={prevSlide}
-                  className="absolute left-0 sm:-left-4 lg:-left-16 top-1/2 -translate-y-1/2 z-40 bg-[#802135]/80 hover:bg-[#802135] text-white w-10 h-10 sm:w-12 sm:h-12 rounded-full transition-colors shadow-lg flex items-center justify-center text-2xl sm:text-3xl"
+                  className="absolute left-0 sm:-left-4 lg:-left-16 top-1/2 -translate-y-1/2 z-40 bg-primary/80 hover:bg-primary text-white w-10 h-10 sm:w-12 sm:h-12 rounded-full transition-colors shadow-lg flex items-center justify-center text-2xl sm:text-3xl"
                   aria-label="Previous"
                 >
                   ‹
@@ -157,7 +157,7 @@ function Home() {
                 {/* Next Button */}
                 <button
                   onClick={nextSlide}
-                  className="absolute right-0 sm:-right-4 lg:-right-16 top-1/2 -translate-y-1/2 z-40 bg-[#802135]/80 hover:bg-[#802135] text-white w-10 h-10 sm:w-12 sm:h-12 rounded-full transition-colors shadow-lg flex items-center justify-center text-2xl sm:text-3xl"
+                  className="absolute right-0 sm:-right-4 lg:-right-16 top-1/2 -translate-y-1/2 z-40 bg-primary/80 hover:bg-primary text-white w-10 h-10 sm:w-12 sm:h-12 rounded-full transition-colors shadow-lg flex items-center justify-center text-2xl sm:text-3xl"
                   aria-label="Next"
                 >
                   ›

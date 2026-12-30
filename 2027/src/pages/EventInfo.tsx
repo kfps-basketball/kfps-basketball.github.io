@@ -111,7 +111,7 @@ function EventInfo() {
                 href={`${import.meta.env.BASE_URL}${doc.file}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center p-4 border-2 border-gray-200 rounded-lg hover:border-primary hover:bg-red-50 transition-colors"
+                className="flex items-center p-4 border-2 border-gray-200 rounded-lg hover:border-primary hover:bg-blue-50 transition-colors"
               >
                 {content}
               </a>

@@ -70,7 +70,7 @@ function Schedule() {
             return (
               <div
                 key={match.id}
-                className="bg-gradient-to-r from-primary to-red-700 rounded-lg shadow-lg p-8 text-white"
+                className="bg-gradient-to-r from-primary to-blue-700 rounded-lg shadow-lg p-8 text-white"
               >
                 <div className="flex flex-col md:flex-row md:items-center md:justify-center gap-4">
                   <div className="flex items-center justify-center space-x-4">
@@ -103,7 +103,7 @@ function Schedule() {
                   <div className="text-primary font-semibold text-lg">
                     {match.time}
                   </div>
-                  <div className="px-3 py-1 bg-red-100 text-primary text-sm rounded-full">
+                  <div className="px-3 py-1 bg-blue-100 text-primary text-sm rounded-full">
                     {match.division}
                   </div>
                 </div>
