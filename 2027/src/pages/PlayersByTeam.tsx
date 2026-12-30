@@ -60,11 +60,15 @@ function PlayersByTeam() {
       <div className="bg-white rounded-lg shadow-md p-8 mb-8">
         <div className="flex items-center space-x-6">
           <div className="w-20 h-20 bg-gray-100 rounded-full flex items-center justify-center overflow-hidden">
-            <img
-              src={`${import.meta.env.BASE_URL}${team.logo}`}
-              alt={`${team.name} logo`}
-              className="w-full h-full object-contain p-2"
-            />
+            {team.logo ? (
+              <img
+                src={`${import.meta.env.BASE_URL}${team.logo}`}
+                alt={`${team.name} logo`}
+                className="w-full h-full object-contain p-2"
+              />
+            ) : (
+              <span className="text-xl font-bold text-primary">{team.name.slice(0, 2)}</span>
+            )}
           </div>
           <div>
             <h1 className="text-3xl font-bold text-primary mb-2">{team.name}</h1>
